@@ -1,6 +1,10 @@
-text {
+.text {
   background-color: blueviolet;
   font-size: 40px;
   letter-spacing: 5px;
   color: #fff;
+}
+
+body {
+  background-color: darkolivegreen;
 }
